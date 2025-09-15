@@ -1,0 +1,9 @@
+ul.square { 
+list-style-type:square; 
+} 
+ol.roman { 
+list-style-type:upper-roman; 
+} 
+ol.alpha { 
+list-style-type:upper-alpha; 
+} 

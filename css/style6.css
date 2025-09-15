@@ -1,0 +1,6 @@
+table, td{ 
+border:1px solid red;} 
+th  { 
+background-color: #C00000; 
+border:3px outset red; 
+color:#ffffff;} 

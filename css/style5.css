@@ -1,0 +1,17 @@
+ul li { 
+list-style:square inside url('list-arrow.png'); 
+background: url(‘wallpaper.jpg’) no-repeat; 
+text-indent:10px; 
+} 
+a:link, a:visited { 
+color:#ff0000; 
+text-decoration:none; 
+font-size:24px; 
+font-weight:bold; 
+} 
+a:hover { 
+color:#03c; 
+} 
+a:active { 
+color: #000; 
+} 
